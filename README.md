@@ -1,126 +1,44 @@
-<div align="center">
+<p><a href="https://karthi-kumar-s-portfolio.vercel.app"><img src="assets/1-intro.webp" width="100%" align="top" alt="Karthi Kumar S. Unreal Developer at Lycus Studio, based in Erode, India. Open to full-time and freelance work."></a><a href="https://karthi-kumar-s-portfolio.vercel.app/#projects"><img src="assets/2-games.webp" width="100%" align="top" alt="F-16 Flight Simulator and Crypt Raider, with gameplay"></a><a href="https://karthi-kumar-s-portfolio.vercel.app/#projects"><img src="assets/3-games.webp" width="100%" align="top" alt="Toon Tanks and Obstacle Assault, with gameplay"></a><a href="https://karthi-kumar-s-portfolio.vercel.app/#projects"><img src="assets/4-worlds.webp" width="100%" align="top" alt="Dynamic Sky System and Interactive Archviz, with footage"></a><a href="https://karthi-kumar-s-portfolio.vercel.app/#projects"><img src="assets/5-cloud.webp" width="100%" align="top" alt="Cloud Pixel Streaming: a player opens a link, AWS Lambda wakes a GPU server, and Unreal streams to the browser"></a><a href="https://www.linkedin.com/in/karthi-kumar-dev/"><img src="assets/6-career.webp" width="100%" align="top" alt="Career timeline: 3D Modelling Intern, Unreal intern and Unreal Developer at Canorous Technologies, then Unreal Developer at Lycus Studio since November 2026"></a><a href="mailto:karthikumarchyouth@gmail.com"><img src="assets/7-hire.webp" width="100%" align="top" alt="Hire Karthi"></a><a href="https://karthi-kumar-s-portfolio.vercel.app"><img src="assets/link-portfolio.png" width="100%" align="top" alt="Portfolio"></a><a href="mailto:karthikumarchyouth@gmail.com"><img src="assets/link-email.png" width="100%" align="top" alt="Email karthikumarchyouth@gmail.com"></a><a href="https://www.linkedin.com/in/karthi-kumar-dev/"><img src="assets/link-linkedin.png" width="100%" align="top" alt="LinkedIn"></a><a href="https://karthi-kumar-s-portfolio.vercel.app/resume.pdf"><img src="assets/link-resume.png" width="100%" align="top" alt="Download resume"></a></p>
 
-`UNREAL ENGINE · REAL-TIME 3D`
+**Code you can open:** [Dynamic Sky System](https://github.com/KarthiKumar-UEdev/dynamic_sky), [Interactive Archviz](https://github.com/KarthiKumar-UEdev/Archviz-1) and [PC Vault](https://github.com/KarthiKumar-UEdev/PC-vault), a PC inventory app with a 3D component viewer.
 
-# KARTHI KUMAR S
+<details>
+<summary><b>Read this as plain text</b></summary>
 
-**Unreal Engine Developer — real-time 3D and cloud pixel streaming.**
+### Karthi Kumar S
 
-Unreal Developer at Lycus Studio, building games and real-time worlds while completing my B.Tech ('27).
+Unreal Developer at Lycus Studio, working remotely from Erode, India. I build gameplay in C++ and Blueprints, real-time worlds, and the cloud systems that stream them to a browser. Open to full-time and freelance work.
 
-<br>
+### Projects
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1D3EEB?style=flat-square&logo=vercel&logoColor=white)](https://karthi-kumar-s-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1D3EEB?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karthi-kumar-dev/)
-[![Email](https://img.shields.io/badge/Email-15171A?style=flat-square&logo=gmail&logoColor=white)](mailto:karthikumarchyouth@gmail.com)
-
-![Status](https://img.shields.io/badge/OPEN_TO_OPPORTUNITIES-1D3EEB?style=flat-square)
-
-</div>
-
----
-
-## Projects
-
-### F-16 Flight Simulator
-`GAME · UE5`
-
-Takeoff, landing, navigation and air-combat training scenarios, each with an in-game briefing. Full HUD with radar, lock-on, missiles and gun, real-world terrain, and DualSense plus keyboard controls.
-
-**UE5 · C++ · Blueprints · Enhanced Input · Cesium**
-
-<br>
-
-### UE5 C++ Games
-`GAMES · C++`
-
-- **Toon Tanks**: top-down tank battle against AI towers
-- **Crypt Raider**: first-person dungeon puzzles with a physics grabber
-- **Obstacle Assault**: platformer course with moving hazards
-
-**UE5 · C++ · Blueprints**
-
-[![Watch Gameplay](https://img.shields.io/badge/Watch_Gameplay-1D3EEB?style=flat-square&logo=vercel&logoColor=white)](https://karthi-kumar-s-portfolio.vercel.app/#projects)
-
-<br>
-
-### Cloud Pixel Streaming Platform
-`CLOUD · PRODUCTION`
-
-On-demand UE5 pixel streaming for real-estate visualization clients. Lambda-managed EC2 GPU lifecycle (create/start on demand, auto-stop via EventBridge), Cloudflare Workers + Tunnel in front, multi-project SSM namespacing. Client work — source is private; architecture available on request.
-
-**UE5 · AWS EC2/Lambda · Cloudflare Workers · Pixel Streaming**
-
-<br>
-
-### Interactive ArchViz
-`REALTIME · CLIENT`
-
-Photorealistic interior walkthroughs with Lumen and Nanite, delivered to the browser via pixel streaming — no install, no GPU required on the client side.
-
-**UE5 · Lumen · Nanite · Blueprints**
-
-[![View Project](https://img.shields.io/badge/View_Project-1D3EEB?style=flat-square&logo=github&logoColor=white)](https://github.com/KarthiKumar-UEdev/Archviz-1)
-
-<br>
-
-### Dynamic Sky System
-`UE5 · SYSTEMS`
-
-Real-time atmospheric system: volumetric clouds, day-night cycle, seamless weather state transitions. Built with Blueprints and Niagara, optimized for 60+ FPS.
-
-**UE5 · Blueprints · Niagara**
-
-[![View Project](https://img.shields.io/badge/View_Project-1D3EEB?style=flat-square&logo=github&logoColor=white)](https://github.com/KarthiKumar-UEdev/dynamic_sky)
-
-<br>
-
-### PC Vault
-`WEB · 3D`
-
-PC inventory management platform with an interactive 3D component viewer. Static-exported Next.js frontend, FastAPI backend, MySQL, deployed on shared hosting with cron-based warranty emails.
-
-**Next.js 15 · FastAPI · MySQL · React Three Fiber**
-
-[![View Project](https://img.shields.io/badge/View_Project-1D3EEB?style=flat-square&logo=github&logoColor=white)](https://github.com/KarthiKumar-UEdev/PC-vault)
-
----
-
-## Skills
-
-| Unreal Engine | Cloud & Infra | Web & Tools |
+| Project | What it is | Built with |
 |:--|:--|:--|
-| Blueprints & C++ | AWS EC2 · Lambda · EventBridge | Next.js · React |
-| Pixel Streaming | S3 · SSM · CloudWatch | FastAPI · MySQL |
-| Lumen · Nanite · Niagara | Cloudflare Workers · Tunnel | Blender · Git |
-| Materials & Lighting | PowerShell · Batch automation | Visual Studio · Rider |
+| F-16 Flight Simulator | Takeoff, landing and air combat with a live HUD, radar and missiles | UE5, C++, Blueprints, Cesium |
+| Crypt Raider | First-person dungeon puzzles with a physics grabber | UE5, C++ |
+| Toon Tanks | Top-down tank battle against AI towers | UE5, C++, Enhanced Input |
+| Obstacle Assault | Platformer with moving platforms and hazards | UE5, C++ |
+| [Dynamic Sky System](https://github.com/KarthiKumar-UEdev/dynamic_sky) | Day and night cycle with volumetric clouds and weather | UE5, Blueprints, Niagara |
+| [Interactive Archviz](https://github.com/KarthiKumar-UEdev/Archviz-1) | Change materials and furniture as you explore | UE5, Lumen, Nanite |
+| Cloud Pixel Streaming | Streams UE5 projects to a browser for real-estate clients. In production, private source | AWS EC2, Lambda, EventBridge, Cloudflare |
+| [PC Vault](https://github.com/KarthiKumar-UEdev/PC-vault) | PC inventory with a 3D component viewer and warranty emails | Next.js 15, FastAPI, MySQL, React Three Fiber |
 
----
+### Tools
 
-## Experience
+| Area | Tools |
+|:--|:--|
+| Unreal Engine | Blueprints, C++, Enhanced Input, Lumen, Nanite, Niagara, Pixel Streaming |
+| 3D art | Blender, Maya, Rizom UV, Substance Painter |
+| Cloud | AWS EC2, Lambda, EventBridge, S3, SSM, CloudWatch, Cloudflare Workers and Tunnel |
+| Web and tools | Next.js, React, FastAPI, MySQL, Git, Rider, Visual Studio, PowerShell |
 
-**Unreal Developer** — Lycus Studio, Remote
-`NOV 2026 – PRESENT` · Full-time
+### Experience
 
-**Unreal Engine Developer** — Canorous Technologies, Coimbatore
-`AUG 2025 – NOV 2026` · Intern → full-time (Jun 2026). Real-time 3D visualization, cloud pixel streaming on AWS, interactive ArchViz for production clients.
+| When | Role | Where |
+|:--|:--|:--|
+| Nov 2026 to now | Unreal Developer | Lycus Studio, remote |
+| Jun to Nov 2026 | Unreal Developer | Canorous Technologies, Coimbatore |
+| Aug 2025 to May 2026 | Unreal Developer intern | Canorous Technologies, Coimbatore |
+| Oct to Dec 2024 | 3D Modelling Intern | Canorous Technologies, Coimbatore |
+| 2023 to 2027 | B.Tech, Information Technology | Bannari Amman Institute of Technology |
 
-**3D Modelling Intern** — Canorous Technologies, Coimbatore
-`OCT – DEC 2024`
-
-**B.Tech Information Technology** — Bannari Amman Institute of Technology
-`2023 – 2027`
-
----
-
-
-
----
-
-<div align="center">
-
-`ERODE, IN · UE5 · AWS · REALTIME`
-
-<sub>© 2026 Karthi Kumar S</sub>
-
-</div>
+</details>
