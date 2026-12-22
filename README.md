@@ -6,11 +6,11 @@
 
 **Unreal Engine Developer — real-time 3D and cloud pixel streaming.**
 
-Shipping production client work at Canorous Technologies while completing my B.Tech ('27).
+Unreal Developer at Lycus Studio, building games and real-time worlds while completing my B.Tech ('27).
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1D3EEB?style=flat-square&logo=vercel&logoColor=white)](#)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1D3EEB?style=flat-square&logo=vercel&logoColor=white)](https://karthi-kumar-s-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1D3EEB?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karthi-kumar-dev/)
 [![Email](https://img.shields.io/badge/Email-15171A?style=flat-square&logo=gmail&logoColor=white)](mailto:karthikumarchyouth@gmail.com)
 
@@ -21,6 +21,28 @@ Shipping production client work at Canorous Technologies while completing my B.T
 ---
 
 ## Projects
+
+### F-16 Flight Simulator
+`GAME · UE5`
+
+Takeoff, landing, navigation and air-combat training scenarios, each with an in-game briefing. Full HUD with radar, lock-on, missiles and gun, real-world terrain, and DualSense plus keyboard controls.
+
+**UE5 · C++ · Blueprints · Enhanced Input · Cesium**
+
+<br>
+
+### UE5 C++ Games
+`GAMES · C++`
+
+- **Toon Tanks**: top-down tank battle against AI towers
+- **Crypt Raider**: first-person dungeon puzzles with a physics grabber
+- **Obstacle Assault**: platformer course with moving hazards
+
+**UE5 · C++ · Blueprints**
+
+[![Watch Gameplay](https://img.shields.io/badge/Watch_Gameplay-1D3EEB?style=flat-square&logo=vercel&logoColor=white)](https://karthi-kumar-s-portfolio.vercel.app/#projects)
+
+<br>
 
 ### Cloud Pixel Streaming Platform
 `CLOUD · PRODUCTION`
@@ -77,10 +99,13 @@ PC inventory management platform with an interactive 3D component viewer. Static
 
 ## Experience
 
-**Unreal Engine Developer** — Canorous Technologies, Coimbatore
-`AUG 2025 – PRESENT` · Intern → full-time (Jun 2026). Real-time 3D visualization, cloud pixel streaming on AWS, interactive ArchViz for production clients.
+**Unreal Developer** — Lycus Studio, Remote
+`NOV 2026 – PRESENT` · Full-time
 
-**3D Art Intern**
+**Unreal Engine Developer** — Canorous Technologies, Coimbatore
+`AUG 2025 – NOV 2026` · Intern → full-time (Jun 2026). Real-time 3D visualization, cloud pixel streaming on AWS, interactive ArchViz for production clients.
+
+**3D Modelling Intern** — Canorous Technologies, Coimbatore
 `OCT – DEC 2024`
 
 **B.Tech Information Technology** — Bannari Amman Institute of Technology
@@ -94,7 +119,7 @@ PC inventory management platform with an interactive 3D component viewer. Static
 
 <div align="center">
 
-`COIMBATORE, IN · UE5 · AWS · REALTIME`
+`ERODE, IN · UE5 · AWS · REALTIME`
 
 <sub>© 2026 Karthi Kumar S</sub>
 
